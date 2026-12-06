@@ -1,0 +1,7 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "Molex 54819-0589") (type "KiCad") (uri "${KIPRJMOD}/libraries/Molex 54819-0589/footprints.pretty") (options "") (descr "Molex 54819-0589"))
+	(lib (name "SN74AXC4T774PWR") (type "KiCad") (uri "${KIPRJMOD}/libraries/SN74AXC4T774PWR/footprints.pretty") (options "") (descr ""))
+	(lib (name "TXS0102VDCTR") (type "KiCad") (uri "${KIPRJMOD}/libraries/TXS0102VDCTR/footprints.pretty") (options "") (descr ""))
+	(lib (name "RP2350A Minimal") (type "KiCad") (uri "${KIPRJMOD}/libraries/RP2350A Minimal.pretty") (options "") (descr ""))
+)

@@ -1,0 +1,6 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "SN74AXC4T774PWR") (type "KiCad") (uri "${KIPRJMOD}/libraries/SN74AXC4T774PWR/SN74AXC4T774PWR.kicad_sym") (options "") (descr ""))
+	(lib (name "TXS0102VDCTR") (type "KiCad") (uri "${KIPRJMOD}/libraries/TXS0102VDCTR/TXS0102VDCTR.kicad_sym") (options "") (descr ""))
+	(lib (name "LSF0102DCUR") (type "KiCad") (uri "${KIPRJMOD}/libraries/LSF0102DCUR/LSF0102DCUR.kicad_sym") (options "") (descr ""))
+)
