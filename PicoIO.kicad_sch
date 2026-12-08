@@ -9291,7 +9291,7 @@
 				)
 			)
 		)
-		(property "Value" "TXS0102VDCTR"
+		(property "Value" "LSF0102DCUR"
 			(at 120.65 167.64 0)
 			(show_name no)
 			(do_not_autoplace no)
