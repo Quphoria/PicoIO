@@ -4,6 +4,12 @@
 	(generator_version "10.0")
 	(uuid "784b4eb9-563c-4bbd-8c70-c4f3b24eaef6")
 	(paper "A4")
+	(title_block
+		(title "PicoIO")
+		(date "2026-12-10")
+		(rev "1.0")
+		(company "Samuel Simpson")
+	)
 	(lib_symbols
 		(symbol "Connector:USB_B_Mini"
 			(pin_names
