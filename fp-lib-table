@@ -4,4 +4,5 @@
 	(lib (name "SN74AXC4T774PWR") (type "KiCad") (uri "${KIPRJMOD}/libraries/SN74AXC4T774PWR/footprints.pretty") (options "") (descr ""))
 	(lib (name "TXS0102VDCTR") (type "KiCad") (uri "${KIPRJMOD}/libraries/TXS0102VDCTR/footprints.pretty") (options "") (descr ""))
 	(lib (name "RP2350A Minimal") (type "KiCad") (uri "${KIPRJMOD}/libraries/RP2350A Minimal.pretty") (options "") (descr ""))
+	(lib (name "KMR231NG_ULC_LFS") (type "KiCad") (uri "${KIPRJMOD}/libraries/KMR231NG_ULC_LFS/footprints.pretty") (options "") (descr ""))
 )

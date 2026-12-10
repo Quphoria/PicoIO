@@ -124,14 +124,6 @@
         [
           "silk_edge_clearance|167773351|129985010|8f9d069b-10ad-4423-b3f2-fe07f6ccddfd|7ca0fd42-5f1d-48da-908f-8287b18a552c",
           "Box Header"
-        ],
-        [
-          "silk_overlap|140409524|128756995|05f414af-f3af-48af-8875-df2b8a0e3855|caa2244a-41af-49ec-8b85-c6d683d6f48f",
-          "Silkscreen Knockout"
-        ],
-        [
-          "silk_overlap|159172423|126635652|3e1b171d-be32-480d-92aa-8b96ff81f1d9|951ba622-12cc-47cf-bc1e-1aa92f87da12",
-          "Silkscreen Knockout"
         ]
       ],
       "meta": {
@@ -681,6 +673,12 @@
         },
         {
           "group_by": true,
+          "label": "Mouser No.",
+          "name": "Mouser No.",
+          "show": true
+        },
+        {
+          "group_by": true,
           "label": "Footprint",
           "name": "Footprint",
           "show": true
@@ -881,6 +879,42 @@
           "group_by": false,
           "label": "Mfr. No",
           "name": "Mfr. No",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Mouser Part Number",
+          "name": "Mouser Part Number",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Manufacturer_Part_Number",
+          "name": "Manufacturer_Part_Number",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Mouser Price/Stock",
+          "name": "Mouser Price/Stock",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Manufacturer_Name",
+          "name": "Manufacturer_Name",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Mfr No.",
+          "name": "Mfr No.",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Height",
+          "name": "Height",
           "show": false
         }
       ],

@@ -1600,387 +1600,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "RPI_DB:Electromechanical | Switches | Tactile/RP-01H0MT-6E9H8F"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "SW"
-				(at -6.35 3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "434133025816"
-				(at -6.096 -4.064 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" "RPI_COMPILED:wurthelek_434133025816"
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "file:///C:\\rpi-pdb\\parts\\Electromechanical\\Switches\\Tactile\\WURTHELEK_434133025816\\datasheets"
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Tactile Pushbutton, SPST, N.O., 4.2x3.2x2.5mm"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "part_uid" "RP-01H0MT-6E9H8F"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "status" "DNU"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "manufacturer" "Wurth Elektronik"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "manufacturer_pn" "434133025816"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "packaging" "330mm dia. tape & reel"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "packaging_qty" "2900"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "lcsc_pn" "C5504987"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "size" "4.2x3.2x2.5mm"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "z_height_max" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "z_height_nom" "2.5mm"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "package" "4.2x3.2x2.5mm"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "RPI_COMPILED:wurthelek_434133025816"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Electromechanical | Switches | Tactile/RP-01H0MT-6E9H8F_0_1"
-				(polyline
-					(pts
-						(xy -3.81 0) (xy -2.54 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -3.81 -2.54) (xy -3.81 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center -2.032 0)
-					(radius 0.508)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 2.54) (xy 1.27 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 1.27) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.032 0)
-					(radius 0.508)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 1.27) (xy -2.54 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 3.81 0) (xy 2.54 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 3.81 -2.54) (xy 3.81 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -6.35 0 0)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(symbol "Electromechanical | Switches | Tactile/RP-01H0MT-6E9H8F_1_1"
-				(pin passive line
-					(at -6.35 -2.54 0)
-					(length 2.54)
-					(name "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 6.35 0 180)
-					(length 2.54)
-					(name "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 6.35 -2.54 180)
-					(length 2.54)
-					(name "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "RPI_DB:Frequency_Timing | Crystals/RP-01G8X7-GS352B"
 			(pin_names
 				(offset 1.016)
@@ -5565,6 +5184,170 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Switch:SW_Push"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "SW"
+				(at 1.27 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "SW_Push"
+				(at 0 -1.524 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Push button switch, generic, two pins"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "switch normally-open pushbutton push-button"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SW_Push_0_1"
+				(circle
+					(center -2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 1.27) (xy 0 3.048)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 1.27) (xy -2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(text "Debug Connector"
 		(exclude_from_sim no)
@@ -5590,7 +5373,7 @@
 	)
 	(text "BOOTSEL Button"
 		(exclude_from_sim no)
-		(at 28.448 138.938 0)
+		(at 24.638 125.73 0)
 		(effects
 			(font
 				(size 2.54 2.54)
@@ -5717,12 +5500,6 @@
 		(uuid "4d485bcf-d8a3-4a4b-b40d-de05f9349108")
 	)
 	(junction
-		(at 22.86 123.19)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "639815e8-bbb7-47e7-8896-3e38fada5a22")
-	)
-	(junction
 		(at 217.17 72.39)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5793,12 +5570,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bb3c18f1-837e-4fa4-92ea-9a600ac1727e")
-	)
-	(junction
-		(at 22.86 138.43)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "beb0de16-71ea-41bb-8efc-2e78770d4cbb")
 	)
 	(junction
 		(at 33.02 64.77)
@@ -5872,7 +5643,7 @@
 	)
 	(wire
 		(pts
-			(xy 22.86 123.19) (xy 22.86 124.46)
+			(xy 22.86 107.95) (xy 22.86 124.46)
 		)
 		(stroke
 			(width 0)
@@ -5989,16 +5760,6 @@
 			(type default)
 		)
 		(uuid "0fd4e529-b70d-48ab-9674-9cead2a9604a")
-	)
-	(wire
-		(pts
-			(xy 25.4 124.46) (xy 25.4 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "12b35fa0-d953-4ef9-9d14-3f2e3fd09f77")
 	)
 	(wire
 		(pts
@@ -6332,7 +6093,7 @@
 	)
 	(wire
 		(pts
-			(xy 22.86 137.16) (xy 22.86 138.43)
+			(xy 22.86 134.62) (xy 22.86 137.16)
 		)
 		(stroke
 			(width 0)
@@ -6429,16 +6190,6 @@
 			(type default)
 		)
 		(uuid "4e150a48-5882-4a47-8daa-08d9fb4151b9")
-	)
-	(wire
-		(pts
-			(xy 22.86 107.95) (xy 22.86 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4e1df61b-4cc8-4087-ad9a-c1142d08b7de")
 	)
 	(wire
 		(pts
@@ -6882,16 +6633,6 @@
 	)
 	(wire
 		(pts
-			(xy 22.86 139.7) (xy 22.86 138.43)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "84b89a0e-f4df-4b51-9152-dd2d2cd3338a")
-	)
-	(wire
-		(pts
 			(xy 144.78 62.23) (xy 144.78 76.2)
 		)
 		(stroke
@@ -6969,26 +6710,6 @@
 			(type default)
 		)
 		(uuid "9112455b-852e-4398-a346-64bf3b2e07f6")
-	)
-	(wire
-		(pts
-			(xy 25.4 137.16) (xy 25.4 138.43)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9273261e-6c22-4fbc-8edc-ef80be00220d")
-	)
-	(wire
-		(pts
-			(xy 25.4 123.19) (xy 22.86 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "955ef1f8-8467-43b2-8c04-7b751ec91e7a")
 	)
 	(wire
 		(pts
@@ -7229,16 +6950,6 @@
 			(type default)
 		)
 		(uuid "c1a69737-666c-4a46-8530-5fae13e7bc91")
-	)
-	(wire
-		(pts
-			(xy 25.4 138.43) (xy 22.86 138.43)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c645ae1f-9648-49c9-a24e-1931dd7ac05a")
 	)
 	(wire
 		(pts
@@ -8532,6 +8243,17 @@
 				)
 			)
 		)
+		(property "Mouser No." "81-GRM155R71E104KE4D"
+			(at 21.59 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "6e79818a-9b40-4e36-a2c2-1c9e53c0196e")
 		)
@@ -8965,6 +8687,17 @@
 				)
 			)
 		)
+		(property "Mouser No." "603-RC0402FR-071KL"
+			(at 59.69 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3655ca7a-9a3d-4402-883f-51aa1b2157a7")
 		)
@@ -9212,6 +8945,17 @@
 			)
 		)
 		(property "z_height_nom" "0.5mm"
+			(at 44.45 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser No." "81-GRM155R71E104KE4D"
 			(at 44.45 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -10019,6 +9763,17 @@
 				)
 			)
 		)
+		(property "Mouser No." "-"
+			(at 41.91 172.72 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "5aaeebd5-38c3-4603-b646-abf85d5b865a")
 		)
@@ -10360,6 +10115,17 @@
 				)
 			)
 		)
+		(property "Mouser No." "81-GRM155R71E104KE4D"
+			(at 78.74 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "30400353-8671-4881-ae5c-804824ba33fb")
 		)
@@ -10639,6 +10405,17 @@
 				)
 			)
 		)
+		(property "Mouser No." "603-RC0402FR-0733RL"
+			(at 217.17 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "afd7d3d9-a942-496f-a518-6213e40591b2")
 		)
@@ -10886,6 +10663,17 @@
 			)
 		)
 		(property "z_height_nom" "0.5mm"
+			(at 31.75 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser No." "81-GRM1555C1H150JA1D"
 			(at 31.75 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -11153,6 +10941,17 @@
 				)
 			)
 		)
+		(property "Mouser No." "81-GRM155R71E104KE4D"
+			(at 67.31 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b2f01619-5c3d-4467-8046-69fc0ba79ce9")
 		)
@@ -11401,193 +11200,6 @@
 		)
 	)
 	(symbol
-		(lib_id "RPI_DB:Electromechanical | Switches | Tactile/RP-01H0MT-6E9H8F")
-		(at 22.86 130.81 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "549f5ddd-21bc-4cd1-9f4c-f38f45eb867e")
-		(property "Reference" "SW1"
-			(at 26.035 129.5399 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "434133025816"
-			(at 26.035 132.0799 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "RP2350A Minimal:wurthelek_434133025816"
-			(at 17.78 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "file:///C:\\rpi-pdb\\parts\\Electromechanical\\Switches\\Tactile\\WURTHELEK_434133025816\\datasheets"
-			(at 17.78 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Tactile Pushbutton, SPST, N.O., 4.2x3.2x2.5mm"
-			(at 22.86 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "part_uid" "RP-01H0MT-6E9H8F"
-			(at 22.86 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "manufacturer" "Wurth Elektronik"
-			(at 22.86 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "manufacturer_pn" "434133025816"
-			(at 22.86 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "packaging" "330mm dia. tape & reel"
-			(at 22.86 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "packaging_qty" "2900"
-			(at 22.86 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "size" "4.2x3.2x2.5mm"
-			(at 22.86 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "z_height_max" ""
-			(at 22.86 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "z_height_nom" "2.5mm"
-			(at 22.86 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "package" "4.2x3.2x2.5mm"
-			(at 22.86 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d24fbc66-9d47-402c-b1b6-a0f7596fc6bf")
-		)
-		(pin "2"
-			(uuid "449b3130-0b73-4b17-9405-a0a6cd97f1b2")
-		)
-		(pin "3"
-			(uuid "af2fa261-40ca-4517-a753-41304dad823a")
-		)
-		(pin "4"
-			(uuid "0603aed4-c820-46c8-89c8-83e883168f73")
-		)
-		(instances
-			(project "PicoIO"
-				(path "/784b4eb9-563c-4bbd-8c70-c4f3b24eaef6/1c3a795f-0c6d-449c-b263-02f644130a43"
-					(reference "SW1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "RPI_DB:Capacitors | MLCC | M1005/RP-019A1P-0C2GHY")
 		(at 190.5 55.88 0)
 		(unit 1)
@@ -11820,6 +11432,17 @@
 			)
 		)
 		(property "z_height_nom" "0.5mm"
+			(at 190.5 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser No." "81-GRM155R60J475ME7D"
 			(at 190.5 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -12109,6 +11732,17 @@
 				)
 			)
 		)
+		(property "Mouser No." "603-RC0402FR-0727RL"
+			(at 167.64 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2df68d1c-65f2-4e63-b5d5-f7334ac2e024")
 		)
@@ -12356,6 +11990,17 @@
 			)
 		)
 		(property "z_height_nom" "0.5mm"
+			(at 55.88 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser No." "81-GRM155R71E104KE4D"
 			(at 55.88 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -12614,6 +12259,17 @@
 			)
 		)
 		(property "z_height_nom" "0.5mm"
+			(at 31.75 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser No." "81-GRM1555C1H150JA1D"
 			(at 31.75 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -12958,6 +12614,17 @@
 				)
 			)
 		)
+		(property "Mouser No." "81-GRM155R71E104KE4D"
+			(at 76.2 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9df8ed3d-e387-4d8c-a210-e6b0af7a4543")
 		)
@@ -13148,6 +12815,17 @@
 			)
 		)
 		(property "z_height_nom" "0.85mm"
+			(at 153.67 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser No." "358-SC1932"
 			(at 153.67 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -13592,6 +13270,17 @@
 				)
 			)
 		)
+		(property "Mouser No." "81-GRM155R71E104KE4D"
+			(at 33.02 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "effc0bb4-1bb2-4696-85dc-47ed0643dc4c")
 		)
@@ -13665,6 +13354,17 @@
 		)
 		(property "Description" "test point"
 			(at 104.14 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser No." ""
+			(at 104.14 176.53 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13842,7 +13542,7 @@
 	)
 	(symbol
 		(lib_id "RPI - Power:GND")
-		(at 22.86 139.7 0)
+		(at 22.86 137.16 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13852,7 +13552,7 @@
 		(dnp no)
 		(uuid "8c2676b7-7416-45d3-8149-70693f60359a")
 		(property "Reference" "#PWR017"
-			(at 22.86 146.05 0)
+			(at 22.86 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13863,7 +13563,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 22.86 143.637 0)
+			(at 22.86 141.097 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -13873,7 +13573,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 22.86 139.7 0)
+			(at 22.86 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13884,7 +13584,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 22.86 139.7 0)
+			(at 22.86 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13895,7 +13595,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 22.86 139.7 0)
+			(at 22.86 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14314,6 +14014,17 @@
 				)
 			)
 		)
+		(property "Mouser No." "81-GRM155R71E104KE4D"
+			(at 101.6 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "328ced30-f1a3-4e55-8af3-b2c1be1a30df")
 		)
@@ -14561,6 +14272,17 @@
 			)
 		)
 		(property "z_height_nom" "0.5mm"
+			(at 90.17 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser No." "81-GRM155R71E104KE4D"
 			(at 90.17 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -14828,6 +14550,17 @@
 				)
 			)
 		)
+		(property "Mouser No." "81-GRM155R71E104KE4D"
+			(at 33.02 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "160b65f7-3f55-4beb-b3b7-21fd228711c8")
 		)
@@ -15076,6 +14809,17 @@
 			)
 		)
 		(property "z_height_nom" "0.5mm"
+			(at 217.17 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser No." "81-GRM155R60J475ME7D"
 			(at 217.17 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -15365,6 +15109,17 @@
 				)
 			)
 		)
+		(property "Mouser No." "603-RC0402FR-071KL"
+			(at 22.86 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "4ba2a2b8-bc9f-4fd7-a827-85d7c53ca405")
 		)
@@ -15612,6 +15367,17 @@
 			)
 		)
 		(property "z_height_nom" "0.5mm"
+			(at 44.45 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser No." "81-GRM155R71E104KE4D"
 			(at 44.45 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -15891,6 +15657,17 @@
 			)
 		)
 		(property "z_height_nom" "0.35mm"
+			(at 167.64 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser No." "603-RC0402FR-0727RL"
 			(at 167.64 20.32 0)
 			(hide yes)
 			(show_name no)
@@ -16215,6 +15992,17 @@
 				)
 			)
 		)
+		(property "Mouser No." ""
+			(at 104.14 181.61 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f753bf43-8f60-4281-ab7e-427f9cfdce31")
 		)
@@ -16222,6 +16010,96 @@
 			(project "PicoIO"
 				(path "/784b4eb9-563c-4bbd-8c70-c4f3b24eaef6/1c3a795f-0c6d-449c-b263-02f644130a43"
 					(reference "TP2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 22.86 129.54 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d96ba83c-0f23-4b71-bce5-4e3b41dc08b0")
+		(property "Reference" "SW1"
+			(at 26.67 128.27 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "KMR231NG ULC LFS"
+			(at 34.29 130.302 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "KMR231NG_ULC_LFS:KMR231NGLFS"
+			(at 17.78 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 17.78 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 22.86 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser No." "611-KMR231NGULCLFS"
+			(at 22.86 129.54 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "513608c6-e27b-4de8-86a8-815b8595c8fa")
+		)
+		(pin "1"
+			(uuid "89e59ddd-d769-42e8-8614-6397c9941231")
+		)
+		(instances
+			(project "PicoIO"
+				(path "/784b4eb9-563c-4bbd-8c70-c4f3b24eaef6/1c3a795f-0c6d-449c-b263-02f644130a43"
+					(reference "SW1")
 					(unit 1)
 				)
 			)
@@ -16470,6 +16348,17 @@
 				)
 			)
 		)
+		(property "Mouser No." "-"
+			(at 170.18 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a6d57f94-79a5-4a70-9a7b-adaee16c9d71")
 		)
@@ -16695,6 +16584,17 @@
 				)
 			)
 		)
+		(property "Mouser No." "-"
+			(at 57.15 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e0e923bb-683d-489a-b6bb-d64213e56ce5")
 		)
@@ -16862,6 +16762,17 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 157.48 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser No." ""
 			(at 157.48 181.61 0)
 			(hide yes)
 			(show_name no)
@@ -17354,6 +17265,17 @@
 			)
 		)
 		(property "z_height_nom" "0.5mm"
+			(at 179.07 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser No." "81-GRM155R60J475ME7D"
 			(at 179.07 55.88 0)
 			(hide yes)
 			(show_name no)
